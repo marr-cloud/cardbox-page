@@ -1,3 +1,8 @@
 allowBuilds:
   '@parcel/watcher': true
   esbuild: true
+overrides:
+  # Transitivas cuyo rango no llega a la versión con el arreglo. Quitar cuando nitropack y @antfu/eslint-config las suban.
+  katex: ^0.18.2
+  minimatch: ^11.0.8
+  tar: ">=8.0.2 <8.2.0"
